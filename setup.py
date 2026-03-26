@@ -14,10 +14,10 @@ from wagalytics import __version__
 
 
 testing_extras = [
-    'pytest==5.3.1',
-    'pytest-django==3.7.0',
-    'wagtail-factories==2.0.0',
-    'factory-boy==2.11.0',
+    'pytest>=6.0',
+    'pytest-django>=4.0',
+    'wagtail-factories>=3.0',
+    'factory-boy>=3.2',
 ]
 
 setup(
@@ -43,10 +43,9 @@ setup(
     include_package_data=True,
     zip_safe=False,
     install_requires=[
-        "wagtail>=2.0",
-        "Django>=2.0.13",
+        "wagtail>=3.0",
+        "Django>=3.2",
         "oauth2client",
-        "wagtailfontawesome>=1.1.2",
         "pyexcel-ods==0.5.3"
     ],
     cmdclass=cmdclass,
